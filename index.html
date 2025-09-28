@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TP To-Do List — FST</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Gestion de Tâches (To-Do)</h1>
+      <p class="subtitle">TP2 JavaScript</p>
+    </header>
+
+    <section class="add-section">
+      <input id="taskInput" type="text" placeholder="Tape ta nouvelle tâche..." aria-label="Nouvelle tâche">
+      <button id="addBtn">Ajouter</button>
+      <button id="clearBtn" class="danger">Tout supprimer</button>
+    </section>
+
+    <section class="search-section">
+      <input id="searchInput" type="text" placeholder="Rechercher une tâche..." aria-label="Rechercher">
+    </section>
+
+    <section class="counters">
+      <span>Total : <strong id="totalCount">0</strong></span>
+      <span>Terminées : <strong id="doneCount">0</strong></span>
+      <span>En cours : <strong id="inProgressCount">0</strong></span>
+    </section>
+
+    <ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+    <footer class="footer">
+      <small>Bienvenue</small>
+    </footer>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
